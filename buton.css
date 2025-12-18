@@ -1,0 +1,23 @@
+.dd {
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+  margin-top: 200px;
+}
+
+.dd:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(135deg, #a777e3, #6e8efb);
+}
+body{
+    display: flex;
+    justify-content: center;
+}
